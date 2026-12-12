@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="is-ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مادن لخدمات المعتمرين | برامج عمرة متكاملة</title>
+<meta name="description" content="شركة مادن لخدمات المعتمرين — إحدى شركات مجموعة مادن. برامج عمرة متكاملة تشمل التأشيرات والسكن والمواصلات والزيارات، وفنادق قريبة من المسجد النبوي في المدينة المنورة.">
+<meta name="theme-color" content="#120944">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مادن لخدمات المعتمرين | Maden Umrah Services">
+<meta property="og:description" content="برامج عمرة متكاملة: تأشيرات، سكن، مواصلات، زيارات.">
+<meta property="og:image" content="assets/photos/nabawi-dusk.jpg">
+<link rel="icon" href="assets/logo.png">
+<link rel="preload" href="fonts/ExpoArabic-Book.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ExpoArabic-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="css/style.css?v=6">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TravelAgency","name":"مادن لخدمات المعتمرين","alternateName":"Maden Umrah Services","parentOrganization":{"@type":"Organization","name":"مجموعة مادن"},"address":{"@type":"PostalAddress","addressLocality":"المدينة المنورة","addressCountry":"SA"},"telephone":"+966148678666","email":"marketing@mohysen.com","logo":"assets/logo.png"}
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 1 1 6.98 3.86Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5 3h3.5l1.7 4.6-2.2 1.5a11 11 0 0 0 6 6l1.5-2.2L20 14.6V18a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M10.5 13.5 3 11l1.5-1.5 7.5.5 4.5-4.5a1.8 1.8 0 0 1 2.5 2.5L14.5 12.5l.5 7.5-1.5 1.5-2.5-7.5-3.5 3.5v2L6 21l-1-2.5L2.5 17.5 4 16h2l4.5-2.5Z"/></symbol>
+  <symbol id="i-train" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l1.5-4M15 21l-1.5-4M9 14h.01M15 14h.01"/></g></symbol>
+  <symbol id="i-bus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M3 11h18M7 17v3M17 17v3M7 14h.01M17 14h.01"/></g></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.8"/></g></symbol>
+  <symbol id="i-visa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3.2"/><path d="M8 17h8M8.8 10h6.4M12 6.8c-1 .9-1.4 2-1.4 3.2s.4 2.3 1.4 3.2c1-.9 1.4-2 1.4-3.2s-.4-2.3-1.4-3.2Z"/></g></symbol>
+  <symbol id="i-mosque" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M7 21v-7a5 5 0 0 1 10 0v7M4 21V9M20 21V9M4 9l0-3M20 9V6M2.5 21h19M12 6V4M10 21v-3a2 2 0 0 1 4 0v3"/></g></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></g></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5L3 8Z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10Z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></g></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l2 2M14.5 8.5l2 2"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.5L16 9.5"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m6-6-6 6 6 6"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M20 4 3 11l7 2.5L12.5 21 20 4Z"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 14 6-6 6 6"/></symbol>
+</svg>
+
+<!-- top bar -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="item hide-m"><svg><use href="#i-pin"/></svg><span lang="ar">المدينة المنورة — المملكة العربية السعودية</span><span lang="en">Madinah — Saudi Arabia</span></span>
+    <a class="item" href="tel:+966148678666"><svg><use href="#i-phone"/></svg><span dir="ltr">00966 14 8678 666</span></a>
+    <a class="item mail" href="mailto:marketing@mohysen.com"><svg><use href="#i-mail"/></svg>marketing@mohysen.com</a>
+    <div class="end"><button class="lang" id="langBtn" type="button"><span lang="ar">English</span><span lang="en">العربية</span></button></div>
+  </div>
+</div>
+
+<!-- header -->
+<header class="header" id="header">
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Maden"><img src="assets/logo.png" alt="مادن لخدمات المعتمرين — Maden Umrah Services"></a>
+    <ul class="menu" id="menu">
+      <li><a href="#home"><span lang="ar">الرئيسية</span><span lang="en">Home</span></a></li>
+      <li><a href="#about"><span lang="ar">من نحن</span><span lang="en">About</span></a></li>
+      <li><a href="#services"><span lang="ar">خدماتنا</span><span lang="en">Services</span></a></li>
+      <li><a href="#journey"><span lang="ar">رحلتك</span><span lang="en">Journey</span></a></li>
+      <li><a href="#hotels"><span lang="ar">فنادقنا</span><span lang="en">Hotels</span></a></li>
+      <li><a href="#contact"><span lang="ar">تواصل معنا</span><span lang="en">Contact</span></a></li>
+    </ul>
+    <a class="btn btn-indigo btn-sm" href="#contact"><span lang="ar">احجز برنامجك</span><span lang="en">Book your program</span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"><img src="assets/photos/nabawi-dusk.jpg" alt=""></div>
+    <img class="hero-sketch" src="assets/sketch-light.png" alt="">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker rv"><span lang="ar">مادن لخدمات المعتمرين</span><span lang="en">Maden Umrah Services</span></span>
+        <h1 class="rv d1"><span lang="ar">برامج متكاملة<em>لضيوف الرحمن</em></span><span lang="en">Integrated Programs<em>for the guests of the Merciful</em></span></h1>
+        <p class="lead rv d2">
+          <span lang="ar">من التأشيرة والاستقبال في المطار، إلى السكن والتنقل المريح بين الأراضي المقدسة، وحتى العودة إلى أوطانكم سالمين — خدمة متكاملة للمعتمرين وزوار مسجد رسول الله ﷺ.</span>
+          <span lang="en">From visas and airport reception to accommodation and comfortable transfers between the holy cities, until your safe return home — comprehensive service for Umrah pilgrims and visitors to the Prophet's Mosque ﷺ.</span>
+        </p>
+        <div class="hero-actions rv d3">
+          <a class="btn btn-gold" href="#contact"><span lang="ar">اطلب برنامجك الآن</span><span lang="en">Request your program</span><svg class="arrow"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-line" href="#hotels"><span lang="ar">استعرض فنادقنا</span><span lang="en">View our hotels</span></a>
+        </div>
+      </div>
+      <div class="hero-visual rv d2">
+        <span class="arch-outline"></span>
+        <div class="arch"><img src="assets/photos/green-dome.jpg" alt="القبة الخضراء في المسجد النبوي الشريف"></div>
+        <div class="arch-mini"><img src="assets/photos/kaaba-eid.jpg" alt="الكعبة المشرفة"></div>
+        <div class="badge"><i><svg><use href="#i-mosque"/></svg></i><div><span lang="ar">مكة المكرمة · المدينة المنورة</span><span lang="en">Makkah · Madinah</span><small lang="ar">برامج شاملة بين الحرمين</small><small lang="en">Full programs between the two Holy Mosques</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK INQUIRY -->
+  <div class="wrap quick rv">
+    <form id="quickForm" novalidate>
+      <div class="field">
+        <label for="q-type"><span lang="ar">نوع البرنامج</span><span lang="en">Program type</span></label>
+        <select id="q-type">
+          <option data-ar="برنامج عمرة متكامل" data-en="Full Umrah program">برنامج عمرة متكامل</option>
+          <option data-ar="حجز سكن فقط" data-en="Accommodation only">حجز سكن فقط</option>
+          <option data-ar="مواصلات وتنقلات" data-en="Transportation only">مواصلات وتنقلات</option>
+          <option data-ar="خدمات كبار الضيوف" data-en="VIP services">خدمات كبار الضيوف</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="q-count"><span lang="ar">عدد المعتمرين</span><span lang="en">Number of pilgrims</span></label>
+        <input id="q-count" type="number" min="1" value="2" inputmode="numeric">
+      </div>
+      <div class="field">
+        <label for="q-date"><span lang="ar">موعد الوصول</span><span lang="en">Arrival date</span></label>
+        <input id="q-date" type="date">
+      </div>
+      <div class="field">
+        <label for="q-airport"><span lang="ar">مطار الوصول</span><span lang="en">Arrival airport</span></label>
+        <select id="q-airport">
+          <option data-ar="المدينة المنورة" data-en="Madinah">المدينة المنورة</option>
+          <option data-ar="جدة" data-en="Jeddah">جدة</option>
+          <option data-ar="ينبع" data-en="Yanbu">ينبع</option>
+        </select>
+      </div>
+      <button class="btn btn-indigo" type="submit"><svg><use href="#i-wa"/></svg><span lang="ar">استفسر عبر واتساب</span><span lang="en">Ask on WhatsApp</span></button>
+    </form>
+  </div>
+
+  <!-- HOTELS STRIP -->
+  <div class="strip">
+    <div class="wrap">
+      <p class="strip-title rv"><span lang="ar">فنادق مجموعة مادن</span><span lang="en">Maden Group Hotels</span></p>
+      <div class="hotels-strip rv d1">
+        <div><b>مادن</b><span>MADEN</span></div>
+        <div><b>مادن الروضة</b><span>MADEN ALRAWDA</span></div>
+        <div><b>مادن طيبة</b><span>MADEN TAIBA</span></div>
+        <div><b>نزل رويال</b><span>NOZOL ROYAL</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about">
+    <div class="wrap about-grid">
+      <div class="collage rv">
+        <span class="dots"></span>
+        <div class="arch"><img src="assets/photos/nabawi-minarets.jpg" alt="مآذن وقباب المسجد النبوي" loading="lazy"></div>
+        <div class="sq"><img src="assets/photos/kaaba-door.jpg" alt="باب الكعبة المشرفة ومقام إبراهيم" loading="lazy"></div>
+        <div class="since"><b lang="ar">مجموعة مادن</b><b lang="en">Maden Group</b><span lang="ar">فنادق في المدينة المنورة ومكة المكرمة</span><span lang="en">Hotels in Madinah and Makkah</span></div>
+      </div>
+      <div class="about-text">
+        <div class="tag rv"><span lang="ar">من نحن</span><small lang="ar">About us</small><span lang="en">About us</span><small lang="en">من نحن</small></div>
+        <div class="head rv d1" style="margin-bottom:26px">
+          <h2><span lang="ar">فكرة عظيمة: <span class="g">خدمة متكاملة</span> لضيوف الرحمن</span><span lang="en">A great idea: <span class="g">complete service</span> for the guests of the Merciful</span></h2>
+        </div>
+        <div lang="ar" class="rv d2">
+          <p class="lead-p">نحن شركة مادن لخدمات المعتمرين، إحدى شركات مجموعة مادن، وقد كانت نتاج فكرة عظيمة ألا وهي تقديم خدمة متكاملة للمعتمرين وزوار مسجد رسول الله صلى الله عليه وسلم، ودعم لهذه البلد الطاهرة بكل فئاتها ومجالاتها اقتصادياً واجتماعياً وإنسانياً.</p>
+          <p>وعليه قمنا باستقطاب جميع احتياجاتنا من الخبرات والكوادر الذين كان في مقدمتهم الشباب السعودي الذي تميز في مجالات عدة، وأظهر للعالم بأسره الطموح اللامحدود للنجاح والمنافسة والتميز.</p>
+          <p>وتمتلك الآن مجموعة مادن عدة فنادق بالمدينة المنورة ومكة المكرمة تتسابق على منافستها أكبر الشركات العالمية والمحلية، وتدار هذه الفنادق بهدف واحد وهو الطموح اللامحدود والنظرة المستقبلية الثاقبة المستوحاة من نجاحات سابقة لمجموعة مادن.</p>
+        </div>
+        <div lang="en" class="rv d2">
+          <p class="lead-p">We are Maden Company for Umrah Services, one of the companies of Maden Group. We were founded on a great idea: to provide comprehensive services to Umrah pilgrims and visitors to the Prophet's Mosque ﷺ, while supporting this blessed country in every field — economically, socially and humanely.</p>
+          <p>We have brought together the expertise and qualified people we need, foremost among them young Saudis who have excelled in many fields and shown the world their unlimited ambition for success, competition and excellence.</p>
+          <p>Maden Group now owns several hotels in Madinah and Makkah, competing with the largest global and local companies — all managed by one principle: unlimited ambition and a visionary outlook built on the Group's previous achievements.</p>
+        </div>
+        <ul class="checks rv d3">
+          <li><svg><use href="#i-check"/></svg><span lang="ar">كوادر سعودية متميزة</span><span lang="en">Outstanding Saudi talent</span></li>
+          <li><svg><use href="#i-check"/></svg><span lang="ar">فنادق قريبة من الحرم</span><span lang="en">Hotels near the Haram</span></li>
+          <li><svg><use href="#i-check"/></svg><span lang="ar">برامج من جميع دول العالم</span><span lang="en">Programs from every country</span></li>
+          <li><svg><use href="#i-check"/></svg><span lang="ar">أسعار تنافسية</span><span lang="en">Competitive prices</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISION -->
+  <section class="sec vision">
+    <div class="wrap">
+      <div class="head center rv">
+        <div class="tag"><span lang="ar">رؤيتنا</span><small lang="ar">Our vision</small><span lang="en">Our vision</span><small lang="en">رؤيتنا</small></div>
+        <h2><span lang="ar">طموحات نتشاركها مع كل من يدعمنا</span><span lang="en">Ambitions we share with everyone who supports us</span></h2>
+      </div>
+      <div class="v-grid">
+        <article class="v-card rv d1"><span class="num">01</span><div class="ic"><svg><use href="#i-heart"/></svg></div><h3><span lang="ar">الداعم الرئيسي</span><span lang="en">The main supporter</span></h3><p><span lang="ar">الداعم الرئيسي اقتصادياً واجتماعياً لأهالي طيبة الطيبة.</span><span lang="en">The main economic and social supporter of the people of Taibah.</span></p></article>
+        <article class="v-card rv d2"><span class="num">02</span><div class="ic"><svg><use href="#i-globe"/></svg></div><h3><span lang="ar">الوصول للعالمية</span><span lang="en">Going global</span></h3><p><span lang="ar">أن نكون اسماً حاضراً عالمياً في خدمة ضيوف الرحمن.</span><span lang="en">Achieving international recognition in serving the guests of the Merciful.</span></p></article>
+        <article class="v-card rv d3"><span class="num">03</span><div class="ic"><svg><use href="#i-key"/></svg></div><h3><span lang="ar">أسلوب إسلامي جديد</span><span lang="en">A new Islamic approach</span></h3><p><span lang="ar">نهج الأسلوب الإسلامي الجديد لإدارة وتشغيل الفنادق.</span><span lang="en">Introducing a new Islamic approach to hotel management and operation.</span></p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="head center rv">
+        <div class="tag"><span lang="ar">خدماتنا</span><small lang="ar">Our services</small><span lang="en">Our services</span><small lang="en">خدماتنا</small></div>
+        <h2><span lang="ar">كل ما تحتاجه لرحلة عمرة <span class="g">مطمئنة</span></span><span lang="en">Everything you need for a <span class="g">peaceful</span> Umrah</span></h2>
+        <p><span lang="ar">برامج عمرة على نطاق واسع من جميع دول العالم، شاملة للتأشيرات والسكن والمواصلات والزيارات، والسياحة عند الرغبة.</span><span lang="en">Umrah programs for pilgrims from all around the world, covering visas, accommodation, transportation and visits — and tourism if desired.</span></p>
+      </div>
+      <div class="s-grid">
+        <article class="s-card rv d1"><div class="ic"><svg><use href="#i-visa"/></svg></div><h3><span lang="ar">التأشيرات</span><span lang="en">Visas</span></h3><span class="en-t" lang="ar">Visas</span><span class="en-t" lang="en">التأشيرات</span><p><span lang="ar">إنهاء إجراءات تأشيرات العمرة ضمن برامج متكاملة لضيوفنا من جميع دول العالم.</span><span lang="en">Umrah visa processing as part of complete programs for guests from every country.</span></p></article>
+        <article class="s-card rv d2"><div class="ic"><svg><use href="#i-bed"/></svg></div><h3><span lang="ar">السكن</span><span lang="en">Accommodation</span></h3><span class="en-t" lang="ar">Accommodation</span><span class="en-t" lang="en">السكن</span><p><span lang="ar">حجوزات سكن لأفضل الفنادق وبجميع المستويات وبأسعار تنافسية في مكة المكرمة والمدينة المنورة.</span><span lang="en">Bookings in the best hotels, at all levels and competitive prices, in Makkah and Madinah.</span></p></article>
+        <article class="s-card rv d3"><div class="ic"><svg><use href="#i-bus"/></svg></div><h3><span lang="ar">المواصلات</span><span lang="en">Transportation</span></h3><span class="en-t" lang="ar">Transportation</span><span class="en-t" lang="en">المواصلات</span><p><span lang="ar">طيران داخلي وقطارات وأحدث طرازات الحافلات والسيارات بجميع أحجامها.</span><span lang="en">Domestic flights, trains, and the latest buses and cars in all sizes.</span></p></article>
+        <article class="s-card rv d1"><div class="ic"><svg><use href="#i-mosque"/></svg></div><h3><span lang="ar">الزيارات</span><span lang="en">Visits</span></h3><span class="en-t" lang="ar">Visits</span><span class="en-t" lang="en">الزيارات</span><p><span lang="ar">تنظيم زيارة مسجد رسول الله ﷺ والمعالم في المدينة المنورة ضمن برنامجك.</span><span lang="en">Organised visits to the Prophet's Mosque ﷺ and landmarks of Madinah within your program.</span></p></article>
+        <article class="s-card rv d2"><div class="ic"><svg><use href="#i-compass"/></svg></div><h3><span lang="ar">السياحة</span><span lang="en">Tourism</span></h3><span class="en-t" lang="ar">Tourism</span><span class="en-t" lang="en">السياحة</span><p><span lang="ar">برامج سياحية إضافية عند الرغبة تكمل رحلتك إلى المملكة.</span><span lang="en">Optional tourism programs to complete your trip to the Kingdom.</span></p></article>
+        <article class="s-card rv d3"><div class="ic"><svg><use href="#i-crown"/></svg></div><h3><span lang="ar">كبار الضيوف</span><span lang="en">VIP guests</span></h3><span class="en-t" lang="ar">VIP Services</span><span class="en-t" lang="en">كبار الضيوف</span><p><span lang="ar">خدمات خاصة لكبار الضيوف والشخصيات الهامة.</span><span lang="en">Dedicated services for VIP guests and important personalities.</span></p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="sec dark journey" id="journey">
+    <div class="photo-bg"><img src="assets/photos/haram-sunset.jpg" alt="" loading="lazy"></div>
+    <div class="wrap">
+      <div class="head center rv">
+        <div class="tag"><span lang="ar">رحلتك معنا</span><small lang="ar">Your journey</small><span lang="en">Your journey</span><small lang="en">رحلتك معنا</small></div>
+        <h2><span lang="ar">من لحظة الوصول وحتى العودة سالمين</span><span lang="en">From arrival until your safe return</span></h2>
+        <p><span lang="ar">تولي حكومة المملكة اهتماماً كبيراً بخدمة ضيوف الرحمن، ونحن نرافقك في كل خطوة.</span><span lang="en">The Saudi government gives great care to the guests of the Merciful — and we accompany you every step of the way.</span></p>
+      </div>
+      <ol class="timeline">
+        <li class="rv d1"><div class="t-ic"><svg><use href="#i-plane"/></svg></div><div><h3><span lang="ar">الاستقبال</span><span lang="en">Reception</span></h3><p><span lang="ar">من مطارات جدة والمدينة المنورة وينبع.</span><span lang="en">At Jeddah, Madinah and Yanbu airports.</span></p></div></li>
+        <li class="rv d2"><div class="t-ic"><svg><use href="#i-bus"/></svg></div><div><h3><span lang="ar">التنقل المريح</span><span lang="en">Comfortable transfer</span></h3><p><span lang="ar">بأفضل المواصلات بين الأراضي المقدسة.</span><span lang="en">With the best transport between the holy cities.</span></p></div></li>
+        <li class="rv d3"><div class="t-ic"><svg><use href="#i-bed"/></svg></div><div><h3><span lang="ar">الإقامة</span><span lang="en">Your stay</span></h3><p><span lang="ar">في فنادق مكة المكرمة والمدينة المنورة.</span><span lang="en">In hotels in Makkah and Madinah.</span></p></div></li>
+        <li class="rv d4"><div class="t-ic"><svg><use href="#i-mosque"/></svg></div><div><h3><span lang="ar">الشعائر والزيارة</span><span lang="en">Rituals &amp; visit</span></h3><p><span lang="ar">أداء العمرة وزيارة المسجد النبوي.</span><span lang="en">Umrah and visiting the Prophet's Mosque.</span></p></div></li>
+        <li class="rv d5"><div class="t-ic"><svg><use href="#i-heart"/></svg></div><div><h3><span lang="ar">العودة سالمين</span><span lang="en">Safe return</span></h3><p><span lang="ar">حتى العودة إلى أوطانكم بسلام.</span><span lang="en">Until you return home safely.</span></p></div></li>
+      </ol>
+      <div class="airports rv">
+        <span><svg><use href="#i-plane"/></svg><b lang="ar">مطارات الاستقبال:</b><b lang="en">Arrival airports:</b></span>
+        <span lang="ar">جدة</span><span lang="en">Jeddah</span>
+        <span lang="ar">المدينة المنورة</span><span lang="en">Madinah</span>
+        <span lang="ar">ينبع</span><span lang="en">Yanbu</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="feature">
+        <div class="f-media rv">
+          <span class="accent"></span>
+          <div class="frame"><img src="assets/room-view.jpg" alt="غرفة فندقية بإطلالة على المسجد النبوي" loading="lazy"></div>
+          <div class="chip-float"><i><svg><use href="#i-bed"/></svg></i><div><span lang="ar">جميع المستويات</span><span lang="en">All levels</span><small lang="ar">بأسعار تنافسية</small><small lang="en">Competitive prices</small></div></div>
+        </div>
+        <div class="f-text rv d1">
+          <div class="tag"><span lang="ar">السكن</span><small lang="ar">Accommodation</small><span lang="en">Accommodation</span><small lang="en">السكن</small></div>
+          <h2><span lang="ar">إقامة مريحة على مقربة من الحرم</span><span lang="en">A comfortable stay close to the Haram</span></h2>
+          <p lang="ar">تقدم شركة مادن لخدمات المعتمرين حجوزات سكن لأفضل الفنادق وبجميع المستويات وبأسعار تنافسية، ومنها فنادق مجموعة مادن في المنطقة المركزية بالمدينة المنورة.</p>
+          <p lang="en">Maden Company for Umrah Services offers bookings in the best hotels at all levels and competitive prices — including Maden Group's own hotels in Madinah's Central Area.</p>
+          <ul class="pills">
+            <li><svg><use href="#i-check"/></svg><span lang="ar">أفضل الفنادق</span><span lang="en">The best hotels</span></li>
+            <li><svg><use href="#i-check"/></svg><span lang="ar">جميع المستويات</span><span lang="en">All levels</span></li>
+            <li><svg><use href="#i-check"/></svg><span lang="ar">أسعار تنافسية</span><span lang="en">Competitive prices</span></li>
+          </ul>
+          <a class="btn btn-indigo" href="#hotels"><span lang="ar">تعرف على فنادقنا</span><span lang="en">Explore our hotels</span><svg class="arrow"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="feature rev">
+        <div class="f-media rv">
+          <div class="transport-tiles">
+            <div class="tile"><svg><use href="#i-plane"/></svg><b><span lang="ar">طيران داخلي</span><span lang="en">Domestic flights</span></b></div>
+            <div class="tile"><svg><use href="#i-train"/></svg><b><span lang="ar">قطارات</span><span lang="en">Trains</span></b></div>
+            <div class="tile"><svg><use href="#i-bus"/></svg><b><span lang="ar">حافلات وسيارات</span><span lang="en">Buses &amp; cars</span></b></div>
+            <div class="tile"><svg><use href="#i-crown"/></svg><b><span lang="ar">كبار الضيوف</span><span lang="en">VIP guests</span></b></div>
+          </div>
+        </div>
+        <div class="f-text rv d1">
+          <div class="tag"><span lang="ar">المواصلات</span><small lang="ar">Transportation</small><span lang="en">Transportation</span><small lang="en">المواصلات</small></div>
+          <h2><span lang="ar">تنقل بكافة أشكاله</span><span lang="en">Transport in every form</span></h2>
+          <p lang="ar">تفتخر شركة مادن لخدمات المعتمرين بأن تقدم حجوزات خدمات النقل بكافة أشكالها من طيران داخلي وقطارات وأحدث طرازات الحافلات والسيارات بجميع أحجامها، وكذلك توفر خدمات كبار الضيوف والشخصيات الهامة.</p>
+          <p lang="en">Maden Company for Umrah Services is proud to offer transportation bookings in all forms — domestic flights, trains, and the latest buses and cars in all sizes — as well as services for VIP guests and important personalities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOTELS + MAP -->
+  <section class="sec hotels" id="hotels">
+    <div class="wrap">
+      <div class="head center rv">
+        <div class="tag"><span lang="ar">فنادقنا</span><small lang="ar">Our hotels</small><span lang="en">Our hotels</span><small lang="en">فنادقنا</small></div>
+        <h2><span lang="ar">فنادق مجموعة مادن <span class="g">بجوار المسجد النبوي</span></span><span lang="en">Maden Group hotels <span class="g">near the Prophet's Mosque</span></span></h2>
+        <p><span lang="ar">أربعة فنادق في المنطقة المركزية بالمدينة المنورة، على بعد دقائق سيراً من المسجد النبوي الشريف.</span><span lang="en">Four hotels in Madinah's Central Area, minutes on foot from the Prophet's Mosque.</span></p>
+      </div>
+      <div class="hm-grid">
+        <div class="h-list" id="hotelList">
+          <div class="h-item rv d1" data-id="maden" role="button" tabindex="0">
+            <span class="mono">م</span>
+            <div><h3>مادن <span class="en">· Maden</span></h3>
+              <p><svg><use href="#i-pin"/></svg><span lang="ar">طريق الملك فهد، حي بضاعة — المنطقة المركزية</span><span lang="en">King Fahd Road, Bada'a — Central Area</span></p></div>
+            <a class="go" href="https://www.google.com/maps/search/?api=1&query=24.4729583,39.6108774" target="_blank" rel="noopener" aria-label="Google Maps"><svg><use href="#i-nav"/></svg></a>
+          </div>
+          <div class="h-item rv d2" data-id="rawda" role="button" tabindex="0">
+            <span class="mono">ر</span>
+            <div><h3>مادن الروضة <span class="en">· Maden Alrawda</span></h3>
+              <p><svg><use href="#i-pin"/></svg><span lang="ar">شارع مصعب بن عمير — المنطقة المركزية</span><span lang="en">Mus'ab bin Umair St. — Central Area</span></p></div>
+            <a class="go" href="https://maps.app.goo.gl/rQ3aAPXfX1ZfqVFY9" target="_blank" rel="noopener" aria-label="Google Maps"><svg><use href="#i-nav"/></svg></a>
+          </div>
+          <div class="h-item rv d3" data-id="taiba" role="button" tabindex="0">
+            <span class="mono">ط</span>
+            <div><h3>مادن طيبة <span class="en">· Maden Taiba</span></h3>
+              <p><svg><use href="#i-pin"/></svg><span lang="ar">حي بضاعة — المنطقة المركزية الشمالية</span><span lang="en">Bada'a — Northern Central Area</span></p></div>
+            <a class="go" href="https://www.google.com/maps/search/?api=1&query=24.4722905,39.6084725" target="_blank" rel="noopener" aria-label="Google Maps"><svg><use href="#i-nav"/></svg></a>
+          </div>
+          <div class="h-item rv d4" data-id="nozol" role="button" tabindex="0">
+            <span class="mono">ن</span>
+            <div><h3>نزل رويال <span class="en">· Nozol Royal</span></h3>
+              <p><svg><use href="#i-pin"/></svg><span lang="ar">شارع أبي عبيدة بن الجراح، حي بضاعة</span><span lang="en">Abu Ubaidah bin Al-Jarrah St., Bada'a</span></p></div>
+            <a class="go" href="https://www.google.com/maps/search/?api=1&query=24.4728029,39.6104785" target="_blank" rel="noopener" aria-label="Google Maps"><svg><use href="#i-nav"/></svg></a>
+          </div>
+          <a class="btn btn-gold rv" href="#contact" style="justify-self:start;margin-top:8px"><span lang="ar">احجز إقامتك في فنادقنا</span><span lang="en">Book your stay with us</span><svg class="arrow"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="map-card rv d2">
+          <div id="map" aria-label="خريطة فنادق مادن"></div>
+          <div class="map-legend"><span><i style="background:var(--indigo)"></i><span lang="ar">فنادق مادن</span><span lang="en">Maden hotels</span></span><span><i style="background:#1f7a4d"></i><span lang="ar">المسجد النبوي</span><span lang="en">Prophet's Mosque</span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="sec" id="gallery">
+    <div class="wrap">
+      <div class="head center rv">
+        <div class="tag"><span lang="ar">من رحاب الحرمين</span><small lang="ar">Gallery</small><span lang="en">Gallery</span><small lang="en">من رحاب الحرمين</small></div>
+        <h2><span lang="ar">مشاهد من مكة المكرمة والمدينة المنورة</span><span lang="en">Scenes from Makkah and Madinah</span></h2>
+      </div>
+      <div class="g-grid rv d1">
+        <figure class="g-item"><img src="assets/photos/haram-aerial.jpg" alt="المسجد الحرام بمكة المكرمة" loading="lazy"><figcaption><span lang="ar">المسجد الحرام</span><span lang="en">Masjid al-Haram</span></figcaption></figure>
+        <figure class="g-item"><img src="assets/photos/nabawi-ramadan.jpg" alt="المسجد النبوي في إحدى ليالي رمضان" loading="lazy"><figcaption><span lang="ar">المسجد النبوي ليلاً</span><span lang="en">The Prophet's Mosque at night</span></figcaption></figure>
+        <figure class="g-item"><img src="assets/photos/kaaba-crowd.jpg" alt="المعتمرون حول الكعبة المشرفة" loading="lazy"><figcaption><span lang="ar">حول الكعبة المشرفة</span><span lang="en">Around the Kaaba</span></figcaption></figure>
+        <figure class="g-item"><img src="assets/photos/nabawi-umbrellas.jpg" alt="مظلات المسجد النبوي" loading="lazy"><figcaption><span lang="ar">مظلات المسجد النبوي</span><span lang="en">The Prophet's Mosque umbrellas</span></figcaption></figure>
+        <figure class="g-item"><img src="assets/photos/kaaba-rain.jpg" alt="الطواف حول الكعبة المشرفة لحظة هطول الأمطار" loading="lazy"><figcaption><span lang="ar">الطواف تحت المطر</span><span lang="en">Tawaf in the rain</span></figcaption></figure>
+      </div>
+      <p class="credit rv"><span lang="ar">الصور:</span><span lang="en">Photos:</span> <a href="https://cc.spa.gov.sa" target="_blank" rel="noopener"><span lang="ar">وكالة الأنباء السعودية (واس) — منصة الصور السعودية</span><span lang="en">Saudi Press Agency (SPA) — Saudi Photos Hub</span></a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="sec quote">
+    <div class="photo-bg"><img src="assets/photos/nabawi-night.jpg" alt="" loading="lazy"></div>
+    <div class="wrap rv">
+      <span class="qm">”</span>
+      <h2><span lang="ar">نأمل</span><span lang="en">We hope</span></h2>
+      <p lang="ar">أن نكون قد وفقنا في التعريف بالخدمات التي تقدمها شركة مادن لخدمات المعتمرين لعملائها الكرام، وأياً كانت طبيعة مهامكم فأنتم جميعاً محل اهتمامنا ومرتكز أعمالنا، ويسعدنا دائماً نيل شرف خدمتكم وتقديم المزيد لنيل رضاكم.</p>
+      <p lang="en">that we have succeeded in introducing the services Maden Company for Umrah Services provides to its esteemed customers. Whatever the nature of your journey, you are all at the heart of our attention and our work, and we are always honoured to serve you and do more to earn your satisfaction.</p>
+      <div class="sign"><span lang="ar">مادن لخدمات المعتمرين</span><span lang="en">Maden Umrah Services</span></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec" id="contact">
+    <div class="wrap c-grid">
+      <div class="c-info rv">
+        <div class="tag"><span lang="ar">تواصل معنا</span><small lang="ar">Contact</small><span lang="en">Contact</span><small lang="en">تواصل معنا</small></div>
+        <h2><span lang="ar">يسعدنا نيل شرف خدمتكم</span><span lang="en">We are honoured to serve you</span></h2>
+        <p><span lang="ar">أرسل لنا تفاصيل رحلتك وسيتواصل معك فريقنا لتجهيز برنامجك.</span><span lang="en">Send us your trip details and our team will get back to you to prepare your program.</span></p>
+        <div class="c-list">
+          <a class="c-item" href="tel:+966148678666"><i><svg><use href="#i-phone"/></svg></i><div><small><span lang="ar">الهاتف</span><span lang="en">Phone</span></small><b>00966 14 8678 666</b></div></a>
+          <a class="c-item wa" href="https://wa.me/966550506877" target="_blank" rel="noopener"><i><svg><use href="#i-wa"/></svg></i><div><small><span lang="ar">واتساب</span><span lang="en">WhatsApp</span></small><b>00966 550506877</b></div></a>
+          <a class="c-item" href="mailto:marketing@mohysen.com"><i><svg><use href="#i-mail"/></svg></i><div><small><span lang="ar">البريد الإلكتروني</span><span lang="en">Email</span></small><b>marketing@mohysen.com</b></div></a>
+          <div class="c-item"><i><svg><use href="#i-pin"/></svg></i><div><small><span lang="ar">العنوان</span><span lang="en">Address</span></small><span lang="ar" style="font:500 16px 'Expo Arabic',sans-serif;color:var(--ink)">المدينة المنورة — المملكة العربية السعودية</span><span lang="en" style="font:500 16px 'Expo Arabic',sans-serif;color:var(--ink)">Madinah — Saudi Arabia</span></div></div>
+        </div>
+      </div>
+      <div class="form-card rv d1">
+        <h3><span lang="ar">اطلب برنامج عمرتك</span><span lang="en">Request your Umrah program</span></h3>
+        <p><span lang="ar">سيتم فتح محادثة واتساب برسالة جاهزة تحتوي على بياناتك.</span><span lang="en">A WhatsApp chat will open with a ready message containing your details.</span></p>
+        <form id="mainForm" class="f-grid" novalidate>
+          <div class="field"><label for="f-name"><span lang="ar">الاسم الكامل</span><span lang="en">Full name</span> *</label><input id="f-name" required data-ar="مثال: عبدالله محمد" data-en="e.g. Abdullah Mohammed" placeholder="مثال: عبدالله محمد"></div>
+          <div class="field"><label for="f-country"><span lang="ar">الدولة</span><span lang="en">Country</span></label><input id="f-country" data-ar="بلد الإقامة" data-en="Country of residence" placeholder="بلد الإقامة"></div>
+          <div class="field"><label for="f-type"><span lang="ar">نوع البرنامج</span><span lang="en">Program type</span></label>
+            <select id="f-type">
+              <option data-ar="برنامج عمرة متكامل" data-en="Full Umrah program">برنامج عمرة متكامل</option>
+              <option data-ar="حجز سكن فقط" data-en="Accommodation only">حجز سكن فقط</option>
+              <option data-ar="مواصلات وتنقلات" data-en="Transportation only">مواصلات وتنقلات</option>
+              <option data-ar="خدمات كبار الضيوف" data-en="VIP services">خدمات كبار الضيوف</option>
+            </select></div>
+          <div class="field"><label for="f-hotel"><span lang="ar">الفندق المفضل</span><span lang="en">Preferred hotel</span></label>
+            <select id="f-hotel">
+              <option data-ar="بدون تفضيل" data-en="No preference">بدون تفضيل</option>
+              <option data-ar="مادن" data-en="Maden">مادن</option>
+              <option data-ar="مادن الروضة" data-en="Maden Alrawda">مادن الروضة</option>
+              <option data-ar="مادن طيبة" data-en="Maden Taiba">مادن طيبة</option>
+              <option data-ar="نزل رويال" data-en="Nozol Royal">نزل رويال</option>
+            </select></div>
+          <div class="field"><label for="f-count"><span lang="ar">عدد المعتمرين</span><span lang="en">Number of pilgrims</span></label><input id="f-count" type="number" min="1" value="2" inputmode="numeric"></div>
+          <div class="field"><label for="f-date"><span lang="ar">موعد الوصول</span><span lang="en">Arrival date</span></label><input id="f-date" type="date"></div>
+          <div class="field full"><label for="f-notes"><span lang="ar">ملاحظات</span><span lang="en">Notes</span></label><textarea id="f-notes" data-ar="أي تفاصيل إضافية تود إخبارنا بها" data-en="Any additional details" placeholder="أي تفاصيل إضافية تود إخبارنا بها"></textarea></div>
+        </form>
+        <div class="form-foot">
+          <button class="btn btn-indigo" type="submit" form="mainForm"><svg><use href="#i-wa"/></svg><span lang="ar">إرسال عبر واتساب</span><span lang="en">Send via WhatsApp</span></button>
+          <small><span lang="ar">لا يتم حفظ بياناتك في الموقع.</span><span lang="en">Your details are not stored on this site.</span></small>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap f-top">
+    <div>
+      <img src="assets/logo-white.png" alt="مادن لخدمات المعتمرين">
+      <p><span lang="ar">شركة مادن لخدمات المعتمرين، إحدى شركات مجموعة مادن — خدمة متكاملة للمعتمرين وزوار مسجد رسول الله ﷺ.</span><span lang="en">Maden Company for Umrah Services, a Maden Group company — complete service for Umrah pilgrims and visitors to the Prophet's Mosque ﷺ.</span></p>
+    </div>
+    <div>
+      <h4><span lang="ar">روابط سريعة</span><span lang="en">Quick links</span></h4>
+      <ul>
+        <li><a href="#about"><span lang="ar">من نحن</span><span lang="en">About</span></a></li>
+        <li><a href="#services"><span lang="ar">خدماتنا</span><span lang="en">Services</span></a></li>
+        <li><a href="#journey"><span lang="ar">رحلتك معنا</span><span lang="en">Your journey</span></a></li>
+        <li><a href="#hotels"><span lang="ar">فنادقنا</span><span lang="en">Hotels</span></a></li>
+        <li><a href="#contact"><span lang="ar">احجز برنامجك</span><span lang="en">Book</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4><span lang="ar">فنادقنا</span><span lang="en">Our hotels</span></h4>
+      <ul>
+        <li>مادن · Maden</li>
+        <li>مادن الروضة · Maden Alrawda</li>
+        <li>مادن طيبة · Maden Taiba</li>
+        <li>نزل رويال · Nozol Royal</li>
+      </ul>
+    </div>
+    <div>
+      <h4><span lang="ar">تواصل معنا</span><span lang="en">Contact</span></h4>
+      <ul>
+        <li><a class="ltr" href="tel:+966148678666">00966 14 8678 666</a></li>
+        <li><a class="ltr" href="https://wa.me/966550506877" target="_blank" rel="noopener">00966 550506877</a></li>
+        <li><a href="mailto:marketing@mohysen.com">marketing@mohysen.com</a></li>
+        <li><span lang="ar">المدينة المنورة — المملكة العربية السعودية</span><span lang="en">Madinah — Saudi Arabia</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <div class="wrap">
+      <span>© <span class="yr"></span> <span lang="ar">مادن لخدمات المعتمرين. جميع الحقوق محفوظة.</span><span lang="en">Maden Umrah Services. All rights reserved.</span></span>
+      <span><span lang="ar">صور الحرمين: واس — منصة الصور السعودية (CC BY-SA 4.0)</span><span lang="en">Holy Mosques photos: SPA — Saudi Photos Hub (CC BY-SA 4.0)</span></span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true"><button type="button" aria-label="Close">×</button><img alt=""></div>
+<a class="fab" href="https://wa.me/966550506877" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<button class="to-top" id="toTop" type="button" aria-label="Top"><svg><use href="#i-up"/></svg></button>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="js/main.js?v=6"></script>
+</body>
+</html>

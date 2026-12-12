@@ -1,0 +1,526 @@
+@font-face{font-family:"Expo Arabic";src:url("../fonts/ExpoArabic-Light.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Expo Arabic";src:url("../fonts/ExpoArabic-Book.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Expo Arabic";src:url("../fonts/ExpoArabic-Medium.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Expo Arabic";src:url("../fonts/ExpoArabic-SemiBold.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Expo Arabic";src:url("../fonts/ExpoArabic-Bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+/* ==========================================================
+   Maden Umrah Services — site styles
+   ========================================================== */
+:root{
+  --indigo:#2b1290;
+  --indigo-2:#3a1fb0;
+  --night:#120944;
+  --night-2:#1b0f5c;
+  --gold:#bea27a;
+  --gold-2:#d8c4a1;
+  --gold-dark:#8a6f4a;
+  --cream:#f7f3ec;
+  --cream-2:#efe8db;
+  --ink:#23212b;
+  --text:#4a4852;
+  --muted:#7a7782;
+  --line:#e6dfd2;
+  --white:#fff;
+  --r:18px;
+  --r-sm:12px;
+  --maxw:1220px;
+  --shadow:0 30px 60px -30px rgba(18,9,68,.35);
+  --shadow-sm:0 12px 30px -18px rgba(18,9,68,.35);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23bea27a' stroke-width='1'%3E%3Crect x='24' y='24' width='48' height='48'/%3E%3Crect x='24' y='24' width='48' height='48' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3Cpath d='M0 0l14 14M96 0L82 14M0 96l14-14M96 96L82 82M48 0v14M48 96V82M0 48h14M96 48H82'/%3E%3C/g%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"Expo Arabic",system-ui,sans-serif;color:var(--text);background:var(--white);line-height:1.9;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4,.f-display{font-family:"Expo Arabic",sans-serif;color:var(--ink);line-height:1.3;font-weight:500}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{width:min(var(--maxw),100% - 48px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+::selection{background:var(--gold);color:#fff}
+
+/* ---------- bilingual ---------- */
+.is-ar [lang="en"]:not(html){display:none!important}
+.is-en [lang="ar"]:not(html){display:none!important}
+.is-en body{line-height:1.75}
+.is-en .f-latin-wide{letter-spacing:.02em}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:999px;font:500 15px "Expo Arabic",sans-serif;border:1px solid transparent;cursor:pointer;transition:transform .3s var(--ease),background .3s,box-shadow .3s,color .3s,border-color .3s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-gold{background:var(--gold);color:#fff;box-shadow:0 14px 30px -14px rgba(138,111,74,.8)}
+.btn-gold:hover{background:var(--gold-dark);transform:translateY(-2px)}
+.btn-indigo{background:var(--indigo);color:#fff;box-shadow:0 14px 30px -14px rgba(43,18,144,.7)}
+.btn-indigo:hover{background:var(--night-2);transform:translateY(-2px)}
+.btn-line{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-line:hover{border-color:var(--gold);color:var(--gold-2)}
+.btn-sm{padding:10px 20px;font-size:14px}
+.arrow{transition:transform .3s var(--ease)}
+.is-en .arrow{transform:scaleX(-1)}
+.btn:hover .arrow{transform:translateX(-4px)}
+.is-en .btn:hover .arrow{transform:scaleX(-1) translateX(-4px)}
+
+/* ---------- topbar ---------- */
+.topbar{background:var(--night);color:#c9c3e6;font-size:13px}
+.topbar .wrap{display:flex;align-items:center;gap:26px;height:42px}
+.topbar a,.topbar span.item{display:inline-flex;align-items:center;gap:8px;transition:color .2s}
+.topbar a:hover{color:var(--gold-2)}
+.topbar svg{width:15px;height:15px;color:var(--gold)}
+.topbar .end{margin-inline-start:auto;display:flex;gap:18px;align-items:center}
+.lang{background:none;border:1px solid rgba(190,162,122,.45);border-radius:99px;padding:3px 14px;font:500 12px "Expo Arabic",sans-serif;color:var(--gold-2);cursor:pointer;transition:background .2s}
+.lang:hover{background:rgba(190,162,122,.15)}
+
+/* ---------- header ---------- */
+.header{position:sticky;top:0;z-index:80;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.5) blur(14px);transition:box-shadow .3s,background .3s}
+.header.scrolled{box-shadow:0 10px 30px -20px rgba(18,9,68,.4)}
+.nav{display:flex;align-items:center;gap:34px;height:84px;transition:height .3s}
+.header.scrolled .nav{height:70px}
+.brand img{height:54px;width:auto;transition:height .3s}
+.header.scrolled .brand img{height:46px}
+.menu{display:flex;gap:30px;list-style:none;margin-inline-start:auto;font:400 15px "Expo Arabic",sans-serif}
+.menu a{color:var(--text);position:relative;padding-block:8px;transition:color .2s}
+.menu a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .3s var(--ease)}
+.menu a:hover,.menu a.active{color:var(--indigo)}
+.menu a:hover::after,.menu a.active::after{transform:scaleX(1)}
+.burger{display:none;margin-inline-start:auto;background:none;border:0;cursor:pointer;color:var(--indigo);width:44px;height:44px;place-items:center}
+.burger svg{width:28px;height:28px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:radial-gradient(1200px 600px at 85% 10%,rgba(58,31,176,.55),transparent 60%),linear-gradient(180deg,var(--night-2),var(--night));color:#e7e3f6;overflow:hidden;padding:90px 0 170px}
+.hero::before{content:"";position:absolute;inset:0;background:var(--pattern) 0 0/96px 96px;opacity:.07;mask-image:radial-gradient(ellipse at 30% 40%,#000 20%,transparent 75%)}
+.hero-sketch{position:absolute;inset-inline-end:-40px;bottom:-30px;width:min(620px,52vw);opacity:.12;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font:500 13px "Expo Arabic",sans-serif;letter-spacing:.08em;color:var(--gold-2);text-transform:uppercase}
+.kicker::before{content:"";width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.hero h1{color:#fff;font-size:clamp(46px,6.2vw,88px);font-weight:600;margin:22px 0 10px;letter-spacing:-.01em}
+.hero h1 em{display:block;font-style:normal;font-weight:300;color:var(--gold);font-size:.52em;margin-top:10px}
+.hero .lead{font-size:clamp(17px,1.5vw,19px);color:#c9c3e6;max-width:33em;margin:24px 0 38px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-visual{position:relative;justify-self:center;width:min(440px,100%)}
+.arch{position:relative;border-radius:999px 999px 18px 18px;overflow:hidden;aspect-ratio:.78;box-shadow:var(--shadow)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(18,9,68,.55))}
+.arch-outline{position:absolute;inset:-18px 18px 18px -18px;border:1px solid rgba(190,162,122,.6);border-radius:999px 999px 18px 18px;pointer-events:none}
+.is-en .arch-outline{inset:-18px -18px 18px 18px}
+.arch-mini{position:absolute;inset-inline-start:-70px;bottom:40px;width:44%;aspect-ratio:.8;border-radius:999px 999px 14px 14px;overflow:hidden;border:6px solid var(--night);box-shadow:var(--shadow)}
+.arch-mini img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;inset-inline-end:-26px;top:58px;background:#fff;color:var(--ink);border-radius:14px;padding:14px 18px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;font:500 14px "Expo Arabic",sans-serif;line-height:1.4}
+.badge i{width:38px;height:38px;border-radius:50%;background:var(--cream);display:grid;place-items:center;color:var(--gold-dark)}
+.badge i svg{width:20px;height:20px}
+.badge small{display:block;font:400 12px "Expo Arabic",sans-serif;color:var(--muted)}
+
+/* ---------- quick booking bar ---------- */
+.quick{position:relative;z-index:5;margin-top:-92px}
+.quick form{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:26px;display:grid;grid-template-columns:repeat(4,1fr) auto;gap:16px;align-items:end;border:1px solid var(--line)}
+.field label{display:block;font:500 13px "Expo Arabic",sans-serif;color:var(--muted);margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:var(--cream);border-radius:var(--r-sm);padding:13px 14px;font-size:15px;outline:none;transition:border-color .2s,background .2s,box-shadow .2s;appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%238a6f4a' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:left 14px center;padding-inline-end:36px}
+.is-en .field select{background-position:right 14px center}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);background:#fff;box-shadow:0 0 0 4px rgba(190,162,122,.18)}
+.quick .btn{height:50px}
+
+/* ---------- brand strip ---------- */
+.strip{padding:70px 0 30px}
+.strip-title{text-align:center;font:500 13px "Expo Arabic",sans-serif;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-bottom:26px}
+.hotels-strip{display:grid;grid-template-columns:repeat(4,1fr)}
+.hotels-strip div{text-align:center;padding:6px 10px;line-height:1.5}
+.hotels-strip div+div{border-inline-start:2px solid var(--gold)}
+.hotels-strip b{display:block;font:500 22px "Expo Arabic",sans-serif;color:var(--gold-dark)}
+.hotels-strip span{font:400 13px "Expo Arabic",sans-serif;color:var(--muted);letter-spacing:.06em}
+
+/* ---------- section heads ---------- */
+section{position:relative}
+.sec{padding:120px 0}
+.head{max-width:900px;margin-bottom:56px}
+.head.center{margin-inline:auto;text-align:center}
+.tag{display:inline-flex;align-items:center;gap:14px;background:var(--gold);color:#fff;font:600 14px "Expo Arabic",sans-serif;padding:7px 30px 7px 34px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%);margin-bottom:22px}
+.is-en .tag{clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 50%,100% 100%,14px 100%,0 50%);padding:7px 34px 7px 30px}
+.tag small{font:400 12px "Expo Arabic",sans-serif;opacity:.9;letter-spacing:.08em;text-transform:uppercase}
+.head h2{font-size:clamp(32px,3.8vw,50px);font-weight:500;letter-spacing:-.01em}
+.head h2 span.g{color:var(--gold)}
+.head p{margin-top:18px;font-size:18px;color:var(--muted)}
+.dark .head h2{color:#fff}
+.dark .head p{color:#bdb6dd}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:90px;align-items:center}
+.collage{position:relative;padding:30px 0 60px;padding-inline-end:70px}
+.collage .arch{aspect-ratio:.82}
+.collage .arch::after{display:none}
+.collage .sq{position:absolute;inset-inline-end:0;bottom:0;width:52%;aspect-ratio:1.1;border-radius:var(--r);overflow:hidden;border:8px solid #fff;box-shadow:var(--shadow)}
+.collage .sq img{width:100%;height:100%;object-fit:cover}
+.collage .dots{position:absolute;inset-inline-start:-30px;top:0;width:140px;height:140px;background:var(--pattern) 0 0/48px 48px;opacity:.45}
+.since{position:absolute;inset-inline-start:-24px;bottom:110px;background:var(--indigo);color:#fff;border-radius:var(--r-sm);padding:18px 22px;box-shadow:var(--shadow);max-width:200px;font:500 14px "Expo Arabic",sans-serif;line-height:1.5}
+.since b{display:block;font-size:28px;color:var(--gold-2);font-weight:600}
+.about-text .lead-p{font-size:20px;color:var(--ink);line-height:1.85;margin-bottom:20px}
+.about-text p{margin-bottom:16px;text-align:justify}
+.is-en .about-text p{text-align:start}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin-top:26px}
+.checks li{display:flex;gap:10px;align-items:center;font:500 15px "Expo Arabic",sans-serif;color:var(--ink)}
+.checks svg{width:22px;height:22px;color:var(--gold);flex:none}
+
+/* vision */
+.vision{background:var(--cream);overflow:hidden}
+.vision::before{content:"";position:absolute;inset:0;background:var(--pattern) 0 0/96px 96px;opacity:.12;mask-image:linear-gradient(90deg,#000,transparent 50%)}
+.is-en .vision::before{mask-image:linear-gradient(270deg,#000,transparent 50%)}
+.v-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.v-card{background:#fff;border-radius:var(--r);padding:40px 34px;border:1px solid var(--line);transition:transform .4s var(--ease),box-shadow .4s;position:relative;overflow:hidden}
+.v-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.v-card .num{font:300 64px/1 "Expo Arabic",sans-serif;color:var(--cream-2);position:absolute;inset-inline-end:24px;top:20px}
+.v-card .ic{width:58px;height:58px;border-radius:16px;background:var(--night);color:var(--gold-2);display:grid;place-items:center;margin-bottom:24px}
+.v-card .ic svg{width:28px;height:28px}
+.v-card h3{font-size:21px;margin-bottom:6px}
+.v-card p{font-size:15px;color:var(--muted)}
+
+/* ---------- services ---------- */
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.s-card{position:relative;padding:38px 32px 34px;border-radius:var(--r);border:1px solid var(--line);background:#fff;transition:transform .4s var(--ease),box-shadow .4s,border-color .4s;overflow:hidden}
+.s-card::before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.is-en .s-card::before{transform-origin:left}
+.s-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+.s-card:hover::before{transform:scaleX(1)}
+.s-card .ic{width:64px;height:64px;border-radius:50%;background:var(--cream);color:var(--gold-dark);display:grid;place-items:center;margin-bottom:24px;transition:background .4s,color .4s}
+.s-card:hover .ic{background:var(--indigo);color:#fff}
+.s-card .ic svg{width:30px;height:30px}
+.s-card h3{font-size:21px;margin-bottom:4px}
+.s-card .en-t{font:400 12px "Expo Arabic",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:12px;display:block}
+.s-card p{font-size:15.5px;color:var(--muted);line-height:1.85}
+
+/* ---------- journey ---------- */
+.dark{background:linear-gradient(180deg,var(--night),var(--night-2));color:#d8d3ee;overflow:hidden}
+.dark::before{content:"";position:absolute;inset:0;background:var(--pattern) 0 0/96px 96px;opacity:.05}
+.journey .head{position:relative}
+.timeline{position:relative;list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:22px;counter-reset:st}
+.timeline::before{content:"";position:absolute;inset-inline:10%;top:38px;height:1px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 16px);opacity:.6}
+.timeline li{position:relative;text-align:center;counter-increment:st}
+.t-ic{width:76px;height:76px;margin:0 auto 22px;border-radius:50%;background:var(--night);border:1px solid rgba(190,162,122,.55);display:grid;place-items:center;color:var(--gold-2);position:relative;transition:background .4s,transform .4s var(--ease)}
+.timeline li:hover .t-ic{background:var(--gold);color:var(--night);transform:scale(1.06)}
+.t-ic svg{width:32px;height:32px}
+.t-ic::after{content:counter(st,decimal-leading-zero);position:absolute;top:-6px;inset-inline-end:-6px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--night);font:600 11px/28px "Expo Arabic",sans-serif}
+.timeline h3{color:#fff;font-size:18px;margin-bottom:6px}
+.timeline p{font-size:14.5px;color:#b7b0d8;line-height:1.75}
+.airports{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:60px}
+.airports span{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(190,162,122,.4);border-radius:99px;padding:9px 20px;font:400 14px "Expo Arabic",sans-serif;color:#efe6d6}
+.airports svg{width:18px;height:18px;color:var(--gold)}
+.airports b{font-weight:500;color:var(--gold-2)}
+
+/* ---------- features ---------- */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+.feature + .feature{margin-top:120px}
+.feature.rev .f-media{order:2}
+.f-media{position:relative}
+.f-media .frame{border-radius:var(--r);overflow:hidden;aspect-ratio:1.25;box-shadow:var(--shadow)}
+.f-media .frame img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.f-media:hover .frame img{transform:scale(1.05)}
+.f-media .accent{position:absolute;inset-inline-start:-22px;top:-22px;width:55%;height:60%;border:1px solid var(--gold);border-radius:var(--r);z-index:-1}
+.f-media .chip-float{position:absolute;inset-inline-end:-20px;bottom:30px;background:#fff;border-radius:var(--r-sm);padding:16px 20px;box-shadow:var(--shadow);font:500 14px "Expo Arabic",sans-serif;color:var(--ink);display:flex;align-items:center;gap:12px;line-height:1.4}
+.f-media .chip-float i{width:40px;height:40px;border-radius:10px;background:var(--gold);color:#fff;display:grid;place-items:center}
+.f-media .chip-float i svg{width:22px;height:22px}
+.f-media .chip-float small{display:block;font:400 12px "Expo Arabic",sans-serif;color:var(--muted)}
+.transport-tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tile{background:var(--cream);border-radius:var(--r);padding:30px 24px;display:flex;flex-direction:column;gap:14px;transition:background .4s,transform .4s var(--ease)}
+.tile:nth-child(2),.tile:nth-child(3){background:var(--night);color:#fff}
+.tile:nth-child(2) b,.tile:nth-child(3) b{color:#fff}
+.tile:hover{transform:translateY(-4px)}
+.tile svg{width:36px;height:36px;color:var(--gold)}
+.tile b{font:500 17px "Expo Arabic",sans-serif;color:var(--ink)}
+.tile small{font-size:13px;opacity:.7;margin-top:-10px}
+.f-text h2{font-size:clamp(30px,3.4vw,44px);margin-bottom:20px}
+.f-text p{font-size:18px;line-height:1.95;text-align:justify}
+.is-en .f-text p{text-align:start}
+.pills{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 34px}
+.pills li{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:8px 16px;font:400 14px "Expo Arabic",sans-serif;color:var(--ink)}
+.pills svg{width:16px;height:16px;color:var(--gold)}
+
+/* ---------- hotels ---------- */
+.hotels{background:var(--cream)}
+.h-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.h-card{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:.78;background:var(--night);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;isolation:isolate;transition:transform .5s var(--ease),box-shadow .5s}
+.h-card::before{content:"";position:absolute;inset:0;background:var(--pattern) 0 0/72px 72px;opacity:.12;z-index:-1;transition:opacity .5s}
+.h-card::after{content:"";position:absolute;inset:14px;border:1px solid rgba(190,162,122,.35);border-radius:calc(var(--r) - 6px);z-index:-1;transition:inset .5s var(--ease),border-color .5s}
+.h-card:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.h-card:hover::before{opacity:.22}
+.h-card:hover::after{inset:20px;border-color:var(--gold)}
+.h-card .mono{position:absolute;top:34px;inset-inline-start:34px;width:54px;height:54px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold-2);font:500 20px "Expo Arabic",sans-serif}
+.h-card .stars{display:flex;gap:4px;color:var(--gold);margin-bottom:12px}
+.h-card .stars svg{width:14px;height:14px}
+.h-card h3{color:#fff;font-size:26px;font-weight:500}
+.h-card span{font:400 13px "Expo Arabic",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-2)}
+.h-card:nth-child(2){background:var(--indigo)}
+.h-card:nth-child(3){background:#2a1d55}
+.h-card:nth-child(4){background:#3b2c1c}
+.h-note{text-align:center;margin-top:34px;color:var(--muted);font-size:15px}
+
+/* ---------- gallery ---------- */
+.g-grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:16px}
+.g-item{position:relative;border-radius:var(--r);overflow:hidden;cursor:zoom-in;background:var(--cream)}
+.g-item:first-child{grid-row:span 2}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.g-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(18,9,68,.7));opacity:0;transition:opacity .4s}
+.g-item figcaption{position:absolute;inset-inline:22px;bottom:18px;color:#fff;font:500 16px "Expo Arabic",sans-serif;z-index:1;transform:translateY(10px);opacity:0;transition:.4s var(--ease)}
+.g-item:hover img{transform:scale(1.07)}
+.g-item:hover::after{opacity:1}
+.g-item:hover figcaption{transform:none;opacity:1}
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(10,5,40,.92);display:none;align-items:center;justify-content:center;padding:30px;backdrop-filter:blur(6px)}
+.lightbox.open{display:flex;animation:fade .3s}
+.lightbox img{max-width:min(1100px,100%);max-height:86vh;border-radius:12px;box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.lightbox button{position:absolute;top:22px;inset-inline-end:22px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:none;color:#fff;font-size:26px;cursor:pointer}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* ---------- quote ---------- */
+.quote{background:var(--night);color:#fff;text-align:center;overflow:hidden}
+.quote::before{content:"";position:absolute;inset:0;background:var(--pattern) 0 0/96px 96px;opacity:.06}
+.quote .wrap{position:relative;max-width:900px}
+.quote .qm{font:600 110px/0.6 "Expo Arabic",sans-serif;color:var(--gold);display:block;margin-bottom:26px}
+.quote h2{color:var(--gold-2);font-size:clamp(28px,3.4vw,42px);font-weight:400;margin-bottom:18px}
+.quote p{font-size:clamp(18px,1.9vw,22px);line-height:1.9;color:#ddd8f0;font-weight:300}
+.quote .sign{margin-top:30px;display:inline-flex;align-items:center;gap:14px;font:500 15px "Expo Arabic",sans-serif;color:var(--gold-2)}
+.quote .sign::before,.quote .sign::after{content:"";width:40px;height:1px;background:var(--gold)}
+
+/* ---------- contact ---------- */
+.c-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.c-info h2{font-size:clamp(30px,3.4vw,44px);margin-bottom:16px}
+.c-info>p{font-size:17px;color:var(--muted);margin-bottom:34px}
+.c-list{display:grid;gap:14px}
+.c-item{display:flex;align-items:center;gap:18px;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r);transition:border-color .3s,box-shadow .3s,transform .3s var(--ease)}
+a.c-item:hover{border-color:var(--gold);box-shadow:var(--shadow-sm);transform:translateY(-2px)}
+.c-item i{width:50px;height:50px;border-radius:14px;background:var(--cream);color:var(--gold-dark);display:grid;place-items:center;flex:none}
+.c-item i svg{width:24px;height:24px}
+.c-item.wa i{background:#e8f8ee;color:#1fa855}
+.c-item small{display:block;font:400 13px "Expo Arabic",sans-serif;color:var(--muted);line-height:1.4}
+.c-item b{font:500 17px "Expo Arabic",sans-serif;color:var(--ink);direction:ltr;unicode-bidi:isolate}
+.form-card{background:var(--cream);border-radius:22px;padding:44px;position:relative;overflow:hidden}
+.form-card::before{content:"";position:absolute;inset-inline-end:-60px;top:-60px;width:220px;height:220px;background:var(--pattern) 0 0/48px 48px;opacity:.25;border-radius:50%}
+.form-card h3{font-size:26px;margin-bottom:6px;position:relative}
+.form-card>p{color:var(--muted);margin-bottom:28px;font-size:15px;position:relative}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;position:relative}
+.f-grid .full{grid-column:1/-1}
+.form-card .field input,.form-card .field select,.form-card .field textarea{background:#fff}
+.form-card textarea{min-height:110px;resize:vertical}
+.form-foot{display:flex;align-items:center;gap:16px;margin-top:24px;flex-wrap:wrap;position:relative}
+.form-foot small{color:var(--muted);font-size:13px;flex:1;min-width:200px}
+.field.err input,.field.err select{border-color:#c94b4b}
+
+/* ---------- footer ---------- */
+.footer{background:var(--night);color:#a9a2cc;font-size:15px;position:relative;overflow:hidden}
+.footer::before{content:"";position:absolute;inset:0;background:var(--pattern) 0 0/96px 96px;opacity:.04}
+.f-top{position:relative;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:50px;padding:80px 0 60px}
+.f-top img{height:70px;width:auto;margin-bottom:22px}
+.f-top p{line-height:1.9;font-size:14.5px}
+.f-top h4{color:#fff;font-size:16px;margin-bottom:20px;position:relative;padding-bottom:12px}
+.f-top h4::after{content:"";position:absolute;inset-inline-start:0;bottom:0;width:28px;height:2px;background:var(--gold)}
+.f-top ul{list-style:none;display:grid;gap:10px}
+.f-top ul a{transition:color .2s}
+.f-top ul a:hover{color:var(--gold-2)}
+.f-top .ltr{direction:ltr;unicode-bidi:isolate}
+.f-bottom{position:relative;border-top:1px solid rgba(255,255,255,.08);padding:22px 0;font-size:13.5px}
+.f-bottom .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* ---------- floating ---------- */
+.fab{position:fixed;inset-inline-start:24px;bottom:24px;z-index:90;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transition:transform .3s var(--ease)}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25d366;animation:ping 2.4s infinite;z-index:-1}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:30px;height:30px}
+@keyframes ping{0%{transform:scale(1);opacity:.5}80%,100%{transform:scale(1.7);opacity:0}}
+.to-top{position:fixed;inset-inline-end:24px;bottom:24px;z-index:90;width:48px;height:48px;border-radius:50%;background:var(--indigo);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;opacity:0;transform:translateY(20px);pointer-events:none;transition:.4s var(--ease);box-shadow:var(--shadow-sm)}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top svg{width:20px;height:20px}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}.rv.d4{transition-delay:.4s}.rv.d5{transition-delay:.5s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.fab::before{animation:none}}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .quick form{grid-template-columns:1fr 1fr}
+  .quick .btn{grid-column:1/-1}
+  .f-top{grid-template-columns:1fr 1fr}
+  .h-grid{grid-template-columns:1fr 1fr}
+  .h-card{aspect-ratio:1.2}
+}
+@media (max-width:960px){
+  .topbar .item.hide-m{display:none}
+  .menu{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(320px,85vw);flex-direction:column;gap:0;background:#fff;padding:100px 30px 30px;box-shadow:var(--shadow);transform:translateX(-110%);transition:transform .45s var(--ease);z-index:-1}
+  .is-en .menu{transform:translateX(110%)}
+  .menu.open{transform:none!important}
+  .menu a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+  .menu a::after{display:none}
+  .burger{display:grid}
+  .nav>.btn{display:none}
+  .hero{padding:60px 0 150px}
+  .hero-grid,.about-grid,.feature,.c-grid{grid-template-columns:1fr;gap:56px}
+  .hero-visual{width:min(340px,80%);order:-1}
+  .arch-mini{inset-inline-start:-40px}
+  .badge{inset-inline-end:-30px}
+  .feature.rev .f-media{order:0}
+  .feature + .feature{margin-top:90px}
+  .v-grid,.s-grid{grid-template-columns:1fr 1fr}
+  .timeline{grid-template-columns:1fr;gap:0;max-width:480px;margin-inline:auto}
+  .timeline::before{inset-inline:auto;inset-inline-start:37px;top:20px;bottom:20px;width:1px;height:auto;background:repeating-linear-gradient(180deg,var(--gold) 0 8px,transparent 8px 16px)}
+  .timeline li{display:grid;grid-template-columns:76px 1fr;gap:22px;text-align:start;padding-bottom:30px}
+  .t-ic{margin:0}
+  .g-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .g-item{aspect-ratio:1.2}
+  .g-item:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:1.6}
+  .sec{padding:90px 0}
+  .collage{max-width:520px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{width:min(var(--maxw),100% - 36px)}
+  .topbar .wrap{gap:14px}
+  .topbar .item.mail{display:none}
+  .v-grid,.s-grid,.h-grid,.f-grid,.checks{grid-template-columns:1fr}
+  .quick form{grid-template-columns:1fr;padding:22px}
+  .hotels-strip{grid-template-columns:1fr 1fr;row-gap:22px}
+  .hotels-strip div:nth-child(3){border-inline-start:0}
+  .hotels-strip b{font-size:19px}
+  .f-top{grid-template-columns:1fr;gap:36px}
+  .form-card{padding:30px 22px}
+  .transport-tiles{gap:12px}
+  .tile{padding:22px 18px}
+  .since{inset-inline-start:0;bottom:90px}
+  .collage{padding-inline-end:40px}
+  .f-media .chip-float{inset-inline-end:10px}
+  .arch-mini{inset-inline-start:-24px;width:40%}
+  .badge{inset-inline-end:-14px;top:30px;padding:10px 14px;font-size:13px}
+  .h-card{aspect-ratio:1.5}
+}
+
+/* ==========================================================
+   v2 additions: photo backgrounds, hotels + map, credits
+   ========================================================== */
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.22;filter:saturate(.7)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,9,68,.2),rgba(18,9,68,.85) 60%),linear-gradient(180deg,transparent 60%,var(--night))}
+.is-en .hero-bg::after{background:linear-gradient(270deg,rgba(18,9,68,.2),rgba(18,9,68,.85) 60%),linear-gradient(180deg,transparent 60%,var(--night))}
+.hero .wrap{position:relative;z-index:1}
+.photo-bg{position:absolute;inset:0;z-index:0}
+.photo-bg img{width:100%;height:100%;object-fit:cover;opacity:.16}
+.dark .wrap,.quote .wrap{position:relative;z-index:1}
+
+/* hotels + map */
+.hm-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:stretch}
+.h-list{display:grid;gap:14px;align-content:start}
+.h-item{display:grid;grid-template-columns:62px 1fr auto;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;cursor:pointer;transition:border-color .3s,box-shadow .3s,transform .3s var(--ease);text-align:start;width:100%}
+.h-item:hover,.h-item.active{border-color:var(--gold);box-shadow:var(--shadow-sm)}
+.h-item.active{transform:translateX(-6px)}
+.is-en .h-item.active{transform:translateX(6px)}
+.h-item .mono{width:62px;height:62px;border-radius:50%;background:var(--night);color:var(--gold-2);display:grid;place-items:center;font:500 22px "Expo Arabic",sans-serif;position:relative}
+.h-item .mono::after{content:"";position:absolute;inset:4px;border:1px solid rgba(190,162,122,.5);border-radius:50%}
+.h-item h3{font-size:19px;margin-bottom:0;line-height:1.4}
+.h-item .en{font:400 12px "Expo Arabic",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-dark)}
+.h-item p{font-size:13.5px;color:var(--muted);line-height:1.6;margin-top:4px;display:flex;gap:6px;align-items:flex-start}
+.h-item p svg{width:15px;height:15px;flex:none;margin-top:3px;color:var(--gold)}
+.h-item .go{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--indigo);transition:background .3s,color .3s}
+.h-item .go svg{width:18px;height:18px}
+.h-item .go:hover{background:var(--indigo);color:#fff}
+.map-card{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);min-height:520px;background:var(--cream-2)}
+#map{position:absolute;inset:0;z-index:1}
+.map-legend{position:absolute;z-index:500;inset-inline-start:16px;bottom:16px;background:rgba(255,255,255,.95);border-radius:12px;padding:10px 14px;font:400 13px "Expo Arabic",sans-serif;display:flex;gap:16px;box-shadow:var(--shadow-sm)}
+.map-legend span{display:inline-flex;align-items:center;gap:7px}
+.map-legend i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.pin{width:40px;height:40px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--indigo);border:3px solid #fff;box-shadow:0 6px 16px rgba(18,9,68,.45);display:grid;place-items:center}
+.pin b{transform:rotate(45deg);color:var(--gold-2);font:600 14px "Expo Arabic",sans-serif}
+.pin.mosque{background:#1f7a4d}
+.pin.mosque b{color:#fff}
+.leaflet-popup-content{font-family:"Expo Arabic",sans-serif!important;text-align:center;margin:12px 16px!important}
+.leaflet-popup-content b{display:block;font-size:15px;color:var(--ink)}
+.leaflet-popup-content small{color:var(--muted)}
+.leaflet-popup-content a{color:var(--indigo)!important;font-size:13px}
+.h-note{margin-top:22px;text-align:start;font-size:13.5px}
+.credit{font-size:12.5px;color:var(--muted);margin-top:18px}
+.credit a{text-decoration:underline;text-underline-offset:3px}
+.dark .credit{color:#8f88b8}
+@media (max-width:960px){
+  .hm-grid{grid-template-columns:1fr}
+  .map-card{min-height:420px}
+}
+@media (max-width:640px){
+  .h-item{grid-template-columns:50px 1fr auto;gap:12px;padding:14px}
+  .h-item .mono{width:50px;height:50px;font-size:18px}
+  .map-card{min-height:360px}
+}
+#map .leaflet-tile-pane{filter:saturate(.55) sepia(.12)}
+
+/* ---------- section label v3: eight-point star + line ---------- */
+html .tag,html.is-en .tag{display:inline-flex;align-items:center;gap:14px;background:none;clip-path:none;padding:0;margin-bottom:20px;color:var(--gold-dark);font:600 16px "Expo Arabic",sans-serif;letter-spacing:0}
+html .tag::before{content:"";flex:none;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='%23bea27a'%3E%3Crect x='8' y='8' width='24' height='24'/%3E%3Crect x='8' y='8' width='24' height='24' transform='rotate(45 20 20)'/%3E%3C/g%3E%3Ccircle cx='20' cy='20' r='6.5' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .8s var(--ease)}
+html .tag:hover::before,.rv.in .tag::before,.tag.rv.in::before{transform:rotate(45deg)}
+html .tag small{display:inline-flex;align-items:center;gap:14px;font:500 11px "Expo Arabic",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);opacity:1}
+html .tag small::before{content:"";width:44px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+html.is-ar .tag small::before{background:linear-gradient(270deg,var(--gold),transparent)}
+.dark .tag,.quote .tag{color:var(--gold-2)}
+.dark .tag small,.quote .tag small{color:#a9a2cc}
+.dark .tag::before{filter:brightness(1.1)}
+html .tag,html.is-en .tag{font-size:18px;gap:16px}
+html .tag::before{width:32px;height:32px}
+html .tag small{font-size:12px}
+html .tag small::before{width:56px}
+
+/* ==========================================================
+   Interactive cards
+   ========================================================== */
+.fx{--mx:50%;--my:50%;--rx:0deg;--ry:0deg;transform-style:preserve-3d;will-change:transform}
+.fx::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s;
+  background:radial-gradient(420px circle at var(--mx) var(--my),rgba(190,162,122,.22),transparent 45%)}
+.fx:hover::after{opacity:1}
+@media (hover:hover) and (pointer:fine){
+  .fx.tilting{transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(-6px)!important;transition:transform .12s linear,box-shadow .4s,background .5s,border-color .4s}
+}
+
+/* service cards: flood to indigo on hover, reveal CTA */
+.s-card{cursor:pointer;display:flex;flex-direction:column;background:#fff;isolation:isolate}
+.s-card > *{position:relative;z-index:1}
+.s-card .flood{position:absolute;z-index:0;inset:0;background:linear-gradient(160deg,var(--night-2),var(--night));clip-path:circle(0% at var(--mx) var(--my));transition:clip-path .7s var(--ease)}
+.s-card .flood::before{content:"";position:absolute;inset:0;background:var(--pattern) 0 0/64px 64px;opacity:.08}
+.s-card:hover .flood,.s-card:focus-visible .flood{clip-path:circle(150% at var(--mx) var(--my))}
+.s-card h3,.s-card p,.s-card .en-t{transition:color .45s}
+.s-card:hover h3{color:#fff}
+.s-card:hover p{color:#c9c3e6}
+.s-card:hover .en-t{color:var(--gold-2)}
+.s-card:hover .ic{background:var(--gold);color:var(--night);transform:rotate(-8deg) scale(1.08)}
+.s-card .ic{transition:background .45s,color .45s,transform .6s var(--ease)}
+.s-card .s-num{position:absolute;inset-inline-end:26px;top:22px;font:300 44px/1 "Expo Arabic",sans-serif;color:var(--cream-2);transition:color .45s,transform .6s var(--ease);z-index:1}
+.s-card:hover .s-num{color:rgba(190,162,122,.35);transform:translateY(-4px)}
+.s-more{margin-top:auto;padding-top:22px;display:inline-flex;align-items:center;gap:10px;font:500 14px "Expo Arabic",sans-serif;color:var(--indigo);transition:color .45s,gap .3s}
+.s-more svg{width:18px;height:18px;transition:transform .3s var(--ease)}
+.is-en .s-more svg{transform:scaleX(-1)}
+.s-card:hover .s-more{color:var(--gold-2);gap:14px}
+.s-more::before{content:"";width:0;height:1px;background:currentColor;transition:width .4s var(--ease)}
+.s-card:hover .s-more::before{width:22px}
+
+/* vision cards: icon spin, number count, gold underline */
+.v-card{cursor:default}
+.v-card .ic{transition:transform .7s var(--ease),background .4s}
+.v-card:hover .ic{transform:rotate(45deg);background:var(--gold)}
+.v-card:hover .ic svg{transform:rotate(-45deg);color:var(--night)}
+.v-card .ic svg{transition:transform .7s var(--ease),color .4s}
+.v-card .num{transition:color .5s,transform .7s var(--ease)}
+.v-card:hover .num{color:var(--gold);transform:scale(1.12)}
+.v-card h3{position:relative;display:inline-block}
+.v-card h3::after{content:"";position:absolute;inset-inline-start:0;bottom:-4px;height:2px;width:0;background:var(--gold);transition:width .5s var(--ease)}
+.v-card:hover h3::after{width:100%}
+
+/* transport tiles: icon moves on hover */
+.tile{position:relative;overflow:hidden;cursor:default}
+.tile svg{transition:transform .6s var(--ease)}
+.tile:hover svg{transform:translate(-6px,-6px) rotate(-6deg) scale(1.12)}
+.is-en .tile:hover svg{transform:translate(6px,-6px) rotate(6deg) scale(1.12)}
+.tile::before{content:"";position:absolute;inset-inline-end:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;border:1px solid rgba(190,162,122,.35);transition:transform .7s var(--ease)}
+.tile:hover::before{transform:scale(1.6)}
+
+/* hotel list items: lift + monogram ring pulse */
+.h-item .mono{transition:transform .5s var(--ease)}
+.h-item:hover .mono{transform:scale(1.08) rotate(-6deg)}
+.h-item .mono::after{transition:inset .5s var(--ease),border-color .5s}
+.h-item:hover .mono::after,.h-item.active .mono::after{inset:-4px;border-color:var(--gold)}
+
+/* form highlight when a service is chosen */
+.form-card.pulse{animation:formPulse 1.4s var(--ease)}
+@keyframes formPulse{0%{box-shadow:0 0 0 0 rgba(190,162,122,.55)}100%{box-shadow:0 0 0 22px rgba(190,162,122,0)}}
+@media (prefers-reduced-motion:reduce){.fx.tilting{transform:none!important}.s-card .flood{transition:none}}
+.h-item{position:relative}
